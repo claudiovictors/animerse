@@ -1,0 +1,48 @@
+<svg width="100%" viewBox="0 0 680 260" role="img" xmlns="http://www.w3.org/2000/svg" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">AnimeVerse logo</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Logo do AnimeVerse com ícone de terminal estilizado e tipografia limpa</desc>
+  <defs>
+    
+  </defs>
+
+  <!-- Ícone: hexágono com símbolo de play/terminal -->
+  <g transform="translate(160, 130)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <!-- Hexágono externo -->
+    <polygon points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" fill="#0F0A1E" stroke="#C084FC" stroke-width="2.5" style="fill:rgb(15, 10, 30);stroke:rgb(192, 132, 252);color:rgb(251, 251, 254);stroke-width:2.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <!-- Hexágono interno decorativo -->
+    <polygon points="0,-54 46,-27 46,27 0,54 -46,27 -46,-27" fill="none" stroke="#C084FC" stroke-width="0.8" opacity="0.3" style="fill:none;stroke:rgb(192, 132, 252);color:rgb(251, 251, 254);stroke-width:0.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.3;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+    <!-- Símbolo > (terminal prompt) -->
+    <polyline points="-22,-20 2,0 -22,20" fill="none" stroke="#F472B6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="fill:none;stroke:rgb(244, 114, 182);color:rgb(251, 251, 254);stroke-width:5px;stroke-linecap:round;stroke-linejoin:round;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <!-- Linha underline do prompt -->
+    <rect x="8" y="13" width="22" height="5" rx="2.5" fill="#C084FC" style="fill:rgb(192, 132, 252);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+    <!-- Pontos de canto decorativos -->
+    <circle cx="0" cy="-72" r="3.5" fill="#F472B6" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <circle cx="62" cy="-36" r="3.5" fill="#F472B6" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <circle cx="62" cy="36" r="3.5" fill="#F472B6" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <circle cx="0" cy="72" r="3.5" fill="#F472B6" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <circle cx="-62" cy="36" r="3.5" fill="#F472B6" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <circle cx="-62" cy="-36" r="3.5" fill="#F472B6" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </g>
+
+  <!-- Texto principal -->
+  <!-- "Anime" -->
+  <text x="252" y="108" font-family="'Inter', sans-serif" font-size="68" font-weight="900" fill="#C084FC" letter-spacing="-2" style="fill:rgb(192, 132, 252);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Inter&quot;, sans-serif;font-size:68px;font-weight:900;text-anchor:start;dominant-baseline:auto">Anime</text>
+
+  <!-- "Verse" com cor diferente -->
+  <text x="252" y="174" font-family="'Inter', sans-serif" font-size="68" font-weight="900" fill="#F472B6" letter-spacing="-2" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Inter&quot;, sans-serif;font-size:68px;font-weight:900;text-anchor:start;dominant-baseline:auto">Verse</text>
+
+  <!-- Linha separadora fina -->
+  <rect x="252" y="188" width="280" height="2" rx="1" fill="#C084FC" opacity="0.25" style="fill:rgb(192, 132, 252);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.25;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Subtítulo -->
+  <text x="252" y="213" font-family="'Inter', sans-serif" font-size="13" font-weight="400" fill="#6B7280" letter-spacing="4" style="fill:rgb(107, 114, 128);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Inter&quot;, sans-serif;font-size:13px;font-weight:400;text-anchor:start;dominant-baseline:auto">YOUR UNIVERSE IN THE TERMINAL</text>
+
+  <!-- Badges -->
+  <rect x="252" y="228" width="38" height="18" rx="9" fill="#C084FC" opacity="0.18" style="fill:rgb(192, 132, 252);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.18;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="271" y="241" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#C084FC" text-anchor="middle" letter-spacing="1" style="fill:rgb(192, 132, 252);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Inter&quot;, sans-serif;font-size:10px;font-weight:700;text-anchor:middle;dominant-baseline:auto">CLI</text>
+
+  <rect x="298" y="228" width="34" height="18" rx="9" fill="#F472B6" opacity="0.18" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.18;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="315" y="241" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="1" style="fill:rgb(244, 114, 182);stroke:none;color:rgb(251, 251, 254);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Inter&quot;, sans-serif;font-size:10px;font-weight:700;text-anchor:middle;dominant-baseline:auto">GO</text>
+</svg>

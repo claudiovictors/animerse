@@ -1,0 +1,52 @@
+# Binários Go
+/animeverse
+/animeverse.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Diretórios de build
+/build/
+/dist/
+/bin/
+/out/
+
+# IDE e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.sublime-project
+.sublime-workspace
+.vim/
+.emacs.d/
+
+# Arquivos de sistema
+Thumbs.db
+.Spotlight-V100
+.Trashes
+desktop.ini
+
+# Arquivos do SO macOS
+.AppleDouble
+.LSOverride
+._*
+
+# Arquivos do Windows
+$RECYCLE.BIN/
+
+# Arquivos de compilação locais
+*.a
+*.o
+
+# Profiling
+*.prof
+*.pprof
+
+# Go workspace file
+go.work
